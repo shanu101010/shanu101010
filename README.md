@@ -1,13 +1,17 @@
 <div align="center">
 
-<!-- 1. Sharp Readable Editorial Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=090f1d&height=150&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=38&fontColor=fde68a&fontAlignY=44&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=15&descAlignY=68&descColor=ff5ea8" width="100%" />
+<!-- 1. Clickable Header Banner (links straight to portfolio) -->
+<a href="https://shanu101010githubio.vercel.app/">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090f1d,85:090f1d,100:ff5ea8&height=155&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=38&fontColor=fde68a&fontAlignY=44&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=15&descAlignY=68&descColor=ff5ea8" width="100%" />
+</a>
 
 <br/>
 
 <!-- 2. Top Action Buttons -->
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-090f1d?style=for-the-badge&logo=vercel&logoColor=fde68a)](https://shanu101010githubio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-shanu101010githubio.vercel.app-090f1d?style=for-the-badge&labelColor=fde68a&logo=vercel&logoColor=090f1d)](https://shanu101010githubio.vercel.app/)
+&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-ff5ea8?style=for-the-badge&logo=linkedin&logoColor=090f1d)](https://www.linkedin.com/in/shanmukhi-shikaram-32858b2a2/)
+&nbsp;
 [![Email](https://img.shields.io/badge/EMAIL-fde68a?style=for-the-badge&logo=gmail&logoColor=090f1d)](mailto:shanmukhiwork1010@gmail.com)
 
 <br/><br/>
@@ -22,20 +26,59 @@
 
 <br/><br/>
 
-<!-- Clickable Banner-Style Project Buttons -->
-[![LLM Content Engine](https://img.shields.io/badge/LLM_CONTENT_ENGINE-Python_%7C_Gemini_API_%7C_Streamlit_%7C_HTML%2FJS-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=streamlit&logoColor=090f1d)](https://trivia-content-engine-3ktykcmdbmpt72b2euzjn3.streamlit.app/)
-<br/>
-[![Order Pipeline](https://img.shields.io/badge/ORDER_PIPELINE-Kafka_%7C_PySpark_%7C_Docker_%7C_Parquet-090f1d?style=for-the-badge&labelColor=fde68a&logo=apachekafka&logoColor=090f1d)](https://github.com/shanu101010/order-pipeline)
-<br/>
-[![IKEA RFM Analytics](https://img.shields.io/badge/IKEA_RFM_ANALYTICS-6_Cohorts_%7C_SQL_%7C_Power_BI-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=powerbi&logoColor=090f1d)](https://github.com/shanu101010/ikea-customer-analytics-rfm/blob/main/README.md)
-<br/>
-[![Cyberbullying NLP](https://img.shields.io/badge/CYBERBULLYING_NLP-TensorFlow_%7C_Keras_%7C_Flask-090f1d?style=for-the-badge&labelColor=fde68a&logo=tensorflow&logoColor=090f1d)](https://github.com/shanu101010/Cyberbullying-detection-major-project-Ngit2k26)
-<br/>
-[![T20 Pressure Index](https://img.shields.io/badge/T20_PRESSURE_INDEX-192K%2B_Balls_%7C_RR_SupeRR_Selector-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=python&logoColor=090f1d)](https://shanu101010githubio.vercel.app/#projects)
-<br/>
-[![Booker API Tests](https://img.shields.io/badge/BOOKER_API_TESTS-pytest_%7C_requests_%7C_CRUD_Suite-090f1d?style=for-the-badge&labelColor=fde68a&logo=pytest&logoColor=090f1d)](https://shanu101010githubio.vercel.app/#projects)
+<!-- Properly Aligned 2-Column Project Cards (no markdown tables) -->
+<table border="0" cellpadding="10" cellspacing="0" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://trivia-content-engine-3ktykcmdbmpt72b2euzjn3.streamlit.app/">
+        <img src="https://img.shields.io/badge/LLM_CONTENT_ENGINE-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=streamlit&logoColor=090f1d" />
+      </a>
+      <br/>
+      <sub><b>Python · Gemini API · Streamlit · HTML/JS</b><br/>Interactive LLM app with model fallback chain &amp; feedback loop</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/shanu101010/order-pipeline">
+        <img src="https://img.shields.io/badge/ORDER_PIPELINE-090f1d?style=for-the-badge&labelColor=fde68a&logo=apachekafka&logoColor=090f1d" />
+      </a>
+      <br/>
+      <sub><b>Kafka · PySpark · Docker · Parquet</b><br/>Real-time streaming ingestion, deduplication &amp; live dashboard</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/shanu101010/ikea-customer-analytics-rfm/blob/main/README.md">
+        <img src="https://img.shields.io/badge/IKEA_RFM_ANALYTICS-090f1d?style=for-the-badge&labelColor=fde68a&logo=powerbi&logoColor=090f1d" />
+      </a>
+      <br/>
+      <sub><b>Python · SQL · Power BI</b><br/>6-cohort segmentation uncovering 68% Champions revenue &amp; 51% churn</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/shanu101010/Cyberbullying-detection-major-project-Ngit2k26">
+        <img src="https://img.shields.io/badge/CYBERBULLYING_NLP-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=tensorflow&logoColor=090f1d" />
+      </a>
+      <br/>
+      <sub><b>TensorFlow · Keras · Flask</b><br/>Deployed toxicity classifier with lexical filter &amp; feedback loop</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://shanu101010githubio.vercel.app/#projects">
+        <img src="https://img.shields.io/badge/T20_PRESSURE_INDEX-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=python&logoColor=090f1d" />
+      </a>
+      <br/>
+      <sub><b>Python · SQL · Statistics</b><br/>192K+ IPL/T20I deliveries scouting analysis (RR SupeRR Selector S2)</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://shanu101010githubio.vercel.app/#projects">
+        <img src="https://img.shields.io/badge/BOOKER_API_TESTS-090f1d?style=for-the-badge&labelColor=fde68a&logo=pytest&logoColor=090f1d" />
+      </a>
+      <br/>
+      <sub><b>Python · pytest · requests</b><br/>Automated CRUD suite flagging 3 input-validation defects</sub>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="3"/>
 
@@ -52,11 +95,20 @@
 
 <br/><br/>
 
-<sub><code>B.E. CS (AI & ML) '26</code> · <code>Techolution Hackathon Finalist (UX)</code> · <code>NPTEL BI Elite & HCI Top 5%</code></sub>
+<!-- 5. Compact Credentials Strip -->
+![Degree](https://img.shields.io/badge/B.E._CS_(AI_%26_ML)-NGIT_'26-090f1d?style=flat-square&labelColor=ff5ea8)
+&nbsp;
+![Hackathon](https://img.shields.io/badge/TECHOLUTION-FINALIST_(UX)-090f1d?style=flat-square&labelColor=fde68a)
+&nbsp;
+![NPTEL](https://img.shields.io/badge/NPTEL-BI_ELITE_%26_HCI_TOP_5%25-090f1d?style=flat-square&labelColor=ff5ea8)
 
 <br/><br/>
 
-<!-- 5. Sharp Rect Footer -->
+[![Visit Portfolio](https://img.shields.io/badge/FULL_PORTFOLIO_%26_CASE_STUDIES-↗-ff5ea8?style=for-the-badge&labelColor=090f1d)](https://shanu101010githubio.vercel.app/)
+
+<br/><br/>
+
+<!-- 6. Sharp Rect Footer -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:fde68a,55:ff5ea8,100:090f1d&height=24&section=footer" width="100%" />
 
 </div>
