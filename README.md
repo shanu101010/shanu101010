@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090f1d,55:ff5ea8,100:fde68a&height=190&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=16&descAlignY=62&descColor=fde68a&animation=fadeIn" width="100%" />
+<!-- Your minimal pixel banner -->
+[![Shanmukhi Shikaram](./banner.svg)](https://shanu101010githubio.vercel.app/)
 
-<!-- Animated Typing SVG -->
+<!-- Animated Typing SVG in butter yellow -->
 <a href="https://shanu101010githubio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2800&pause=900&color=FDE68A&center=true&vCenter=true&width=640&lines=Building+Dimaag+Arcade+%26+LLM+Apps;Real-Time+Kafka+%2B+PySpark+Pipelines;Turning+Messy+Data+Into+Clean+UX" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=2600&pause=900&color=FDE68A&center=true&vCenter=true&width=640&lines=DATA+%E2%80%A2+AI+%E2%80%A2+DESIGN;BUILDING+DIMAAG+ARCADE+%26+LLM+APPS;REAL-TIME+KAFKA+%2B+PYSPARK+PIPELINES" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -16,12 +16,9 @@
 
 <br/>
 
-<!-- Glowing Divider Line -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="3"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="2"/>
 
-<br/>
-
-### `✦ STACK ✦`
+### `// STACK`
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=python,postgres,kafka,docker,tensorflow,flask,figma,aws,git,github,vscode&theme=dark&perline=6" />
@@ -29,7 +26,7 @@
 
 <br/><br/>
 
-### `✦ SHIPPED PROJECTS ✦`
+### `// SHIPPED PROJECTS`
 
 </div>
 
@@ -89,8 +86,5 @@
 <br/>
 
 <sub>B.E. CS (AI & ML) '26 • Techolution Hackathon Finalist • NPTEL Elite & Top 5%</sub>
-
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fde68a,45:ff5ea8,100:090f1d&height=95&section=footer" width="100%" />
 
 </div>
