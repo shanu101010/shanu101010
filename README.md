@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- 1. Animated Full-Width Pixel Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090f1d,45:ff5ea8,100:fde68a&height=180&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=38&fontColor=f8fafc&fontAlignY=38&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=16&descAlignY=62&descColor=090f1d&animation=fadeIn" width="100%" />
+<!-- 1. Sharp Angled Editorial Header (No Floaty Waves) -->
+<img src="https://capsule-render.vercel.app/api?type=slices&color=0:090f1d,45:ff5ea8,100:fde68a&height=165&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=38&fontColor=f8fafc&fontAlignY=45&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=16&descAlignY=68&descColor=090f1d&animation=scaleIn" width="100%" />
 
-<!-- 2. Animated Pixel Typing Loop -->
+<!-- 2. Crisp Pixel Typing Loop -->
 <a href="https://shanu101010githubio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=2400&pause=800&color=FDE68A&center=true&vCenter=true&width=680&lines=SHANU101010.EXE+%E2%80%94+PORTFOLIO;BUILDING+DIMAAG+ARCADE+%26+LLM+APPS;REAL-TIME+KAFKA+%2B+PYSPARK+PIPELINES;TURNING+MESSY+DATA+INTO+CLEAN+UX" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=2200&pause=700&color=FDE68A&center=true&vCenter=true&width=680&lines=SHANU101010.EXE+%E2%80%94+PORTFOLIO;BUILDING+DIMAAG+ARCADE+%26+LLM+APPS;REAL-TIME+KAFKA+%2B+PYSPARK+PIPELINES;TURNING+MESSY+DATA+INTO+CLEAN+UX" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -17,13 +17,13 @@
 
 <br/><br/>
 
-<!-- Animated Neon Divider -->
+<!-- Hard Pixel Divider -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="3"/>
 
 <br/>
 
-<!-- 4. Animated Section Header: SHIPPED PROJECTS -->
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=1800&pause=99999&color=FF5EA8&center=true&vCenter=true&width=420&lines=%E2%9C%A6+SHIPPED_PROJECTS.EXE+%E2%9C%A6" alt="Shipped Projects" />
+<!-- 4. Section Header: SHIPPED PROJECTS -->
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=1400&pause=99999&color=FF5EA8&center=true&vCenter=true&width=420&lines=%E2%9C%A6+SHIPPED_PROJECTS.EXE+%E2%9C%A6" alt="Shipped Projects" />
 
 <br/>
 
@@ -46,8 +46,8 @@
 
 <br/>
 
-<!-- 5. Animated Section Header: TECH STACK -->
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=1800&pause=99999&color=FDE68A&center=true&vCenter=true&width=420&lines=%E2%9C%A6+TECH_STACK.EXE+%E2%9C%A6" alt="Tech Stack" />
+<!-- 5. Section Header: TECH STACK -->
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=1400&pause=99999&color=FDE68A&center=true&vCenter=true&width=420&lines=%E2%9C%A6+TECH_STACK.EXE+%E2%80%A6" alt="Tech Stack" />
 
 <br/>
 
@@ -57,12 +57,12 @@
 
 <br/><br/>
 
-<!-- 6. Animated Credentials Ticker -->
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=12&duration=2600&pause=900&color=FFB7D5&center=true&vCenter=true&width=640&lines=B.E.+CS+(AI+%26+ML)+%E2%80%A2+NGIT+'26;TECHOLUTION+HACKATHON+FINALIST+(UX);NPTEL+BI+%26+ANALYTICS+ELITE;NPTEL+HCI+TOP+5%25" alt="Credentials" />
+<!-- 6. Credentials Typing Ticker -->
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=12&duration=2400&pause=800&color=FFB7D5&center=true&vCenter=true&width=640&lines=B.E.+CS+(AI+%26+ML)+%E2%80%A2+NGIT+'26;TECHOLUTION+HACKATHON+FINALIST+(UX);NPTEL+BI+%26+ANALYTICS+ELITE;NPTEL+HCI+TOP+5%25" alt="Credentials" />
 
 <br/>
 
-<!-- 7. Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fde68a,55:ff5ea8,100:090f1d&height=95&section=footer" width="100%" />
+<!-- 7. Sharp Rect Footer (No Waves) -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:fde68a,55:ff5ea8,100:090f1d&height=24&section=footer" width="100%" />
 
 </div>
