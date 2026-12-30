@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- 1. Sharp Angled Editorial Header -->
-<img src="https://capsule-render.vercel.app/api?type=slices&color=0:090f1d,45:ff5ea8,100:fde68a&height=165&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=38&fontColor=f8fafc&fontAlignY=45&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=16&descAlignY=68&descColor=090f1d&animation=scaleIn" width="100%" />
+<!-- 1. Sharp Readable Editorial Header -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=090f1d&height=150&section=header&text=SHANMUKHI%20SHIKARAM&fontSize=38&fontColor=fde68a&fontAlignY=44&desc=DATA%20%E2%80%A2%20AI%20%E2%80%A2%20DESIGN&descSize=15&descAlignY=68&descColor=ff5ea8" width="100%" />
 
 <br/>
 
@@ -18,12 +18,12 @@
 <br/>
 
 <!-- 3. Section Header: SHIPPED PROJECTS -->
-<h3><code>// SHIPPED_PROJECTS.EXE</code></h3>
+![Shipped Projects](https://img.shields.io/badge/SHIPPED_PROJECTS.EXE-ff5ea8?style=for-the-badge&labelColor=090f1d)
 
-<br/>
+<br/><br/>
 
 <!-- Clickable Banner-Style Project Buttons -->
-[![LLM Trivia Engine](https://img.shields.io/badge/LLM_CONTENT_ENGINE-Python_%7C_Gemini_API_%7C_Streamlit_%7C_HTML%2FJS-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=streamlit&logoColor=090f1d)](https://trivia-content-engine-3ktykcmdbmpt72b2euzjn3.streamlit.app/)
+[![LLM Content Engine](https://img.shields.io/badge/LLM_CONTENT_ENGINE-Python_%7C_Gemini_API_%7C_Streamlit_%7C_HTML%2FJS-090f1d?style=for-the-badge&labelColor=ff5ea8&logo=streamlit&logoColor=090f1d)](https://trivia-content-engine-3ktykcmdbmpt72b2euzjn3.streamlit.app/)
 <br/>
 [![Order Pipeline](https://img.shields.io/badge/ORDER_PIPELINE-Kafka_%7C_PySpark_%7C_Docker_%7C_Parquet-090f1d?style=for-the-badge&labelColor=fde68a&logo=apachekafka&logoColor=090f1d)](https://github.com/shanu101010/order-pipeline)
 <br/>
@@ -42,9 +42,9 @@
 <br/>
 
 <!-- 4. Section Header: TECH STACK -->
-<h3><code>// TECH_STACK.EXE</code></h3>
+![Tech Stack](https://img.shields.io/badge/TECH_STACK.EXE-fde68a?style=for-the-badge&labelColor=090f1d)
 
-<br/>
+<br/><br/>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=python,postgres,kafka,docker,tensorflow,flask,figma,aws,git,github,vscode&theme=dark&perline=6" />
